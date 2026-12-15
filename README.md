@@ -1,7 +1,7 @@
 <!-- ═══════════════════════ HERO ═══════════════════════ -->
 
 <p align="center">
-  <a href="https://rajatkumar.work.gd">
+  <a href="https://rajatkumar.xyz">
     <img src="intro_banner_animation.gif" alt="Rajat Kumar" loading="lazy" />
   </a>
 </p>
