@@ -31,7 +31,7 @@
 - 🔭 I build **self-contained single-page apps** — a QR generator, a Tetris clone, a PDF→Word converter — open one file and it just works.
 - 🧠 Working across **full-stack web** and **applied Python**: media forensics, prediction models and data dashboards.
 - 🧩 Sharpening my **DSA** on LeetCode, CodeChef and Codeforces.
-- 📍 Based in **Mumbai, India** — more of my work lives at **[rajatkumar.work.gd](https://rajatkumar.work.gd)**.
+- 📍 Based in **Mumbai, India** — more of my work lives at **[rajatkumar.work.gd](https://rajatkumar.xyz)**.
 
 ---
 
